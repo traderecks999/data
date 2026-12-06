@@ -2177,6 +2177,26 @@
       "count": 1,
       "last404Utc": "2026-11-29T06:24:37Z",
       "nextTryUtc": "2026-12-29T06:24:37Z"
+    },
+    "# last_extracted_awst: 2026-11-30 16:07 AWST": {
+      "count": 1,
+      "last404Utc": "2026-12-05T16:30:39Z",
+      "nextTryUtc": "2027-01-04T16:30:39Z"
+    },
+    "# last_extracted_utc: 2026-11-30T08:07:35Z": {
+      "count": 1,
+      "last404Utc": "2026-12-05T16:30:50Z",
+      "nextTryUtc": "2027-01-04T16:30:50Z"
+    },
+    "ML5.AX": {
+      "count": 1,
+      "last404Utc": "2026-12-06T03:53:22Z",
+      "nextTryUtc": "2027-01-05T03:53:22Z"
+    },
+    "XL8.AX": {
+      "count": 1,
+      "last404Utc": "2026-12-06T11:29:34Z",
+      "nextTryUtc": "2027-01-05T11:29:34Z"
     }
   }
 }

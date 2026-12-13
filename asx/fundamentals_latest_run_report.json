@@ -1,31 +1,43 @@
 {
-  "runId": "20261206T114605Z",
-  "runDir": "/repo/asx/_runs/20261206T114605Z",
+  "runId": "20261213T114704Z",
+  "runDir": "/repo/asx/_runs/20261213T114704Z",
   "mode": "full",
   "summaryPerRun": 0,
   "qsRatePerMin": 6.0,
-  "plannedRefresh": 2313,
-  "attempted": 2313,
-  "ok": 2309,
-  "successRate": 0.9982706441850411,
-  "elapsedSeconds": 69336.407,
+  "plannedRefresh": 2323,
+  "attempted": 2323,
+  "ok": 2307,
+  "successRate": 0.9931123547137323,
+  "elapsedSeconds": 69396.911,
   "httpStatusCounts": {
-    "404": 4
+    "404": 16
   },
   "failureCounts": {
-    "not_found": 4
+    "not_found": 16
   },
   "notFoundSymbols": [
-    "# last_extracted_awst: 2026-11-30 16:07 AWST",
-    "# last_extracted_utc: 2026-11-30T08:07:35Z",
-    "ML5.AX",
-    "XL8.AX"
+    "# last_extracted_awst: 2026-12-07 15:59 AWST",
+    "# last_extracted_utc: 2026-12-07T07:59:39Z",
+    "AC5.AX",
+    "CB1.AX",
+    "CDV.AX",
+    "KF1.AX",
+    "LA1.AX",
+    "LR9.AX",
+    "PC3.AX",
+    "SH1.AX",
+    "SH2.AX",
+    "SS2.AX",
+    "TFQ.AX",
+    "TQ1.AX",
+    "TQ2.AX",
+    "VGX.AX"
   ],
-  "notFoundCount": 4,
-  "quarantineCount": 439,
+  "notFoundCount": 16,
+  "quarantineCount": 445,
   "cursorBefore": 1411,
   "cursorAfter": 1451,
   "cursorAdvanced": false,
-  "generatedAtUtc": "2026-12-06T11:46:13Z",
+  "generatedAtUtc": "2026-12-13T11:47:11Z",
   "abortReason": null
 }
